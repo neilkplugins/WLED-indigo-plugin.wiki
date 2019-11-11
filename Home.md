@@ -2,13 +2,21 @@
 
 This is very much work in progress and to be used entirely at your own risk. This is my first plugin and I am doing it as a practical driver to learn python, and developing Indigo plugins. The very first version lacks more than it includes, and I would be embarrassed to show the code to my mother. That said it will work, and I will improve with my learning to do this properly. I only share now as it may already have utility for people, and we seem to have interest. I am sure we can also unlock the help we need.
 
-Right now the major ToDo's are :-
+Provides the following actions for each WLED device
 
-Validate the IP configuration
-Crack the flattening of the JSON response, at present I use a very ugly kludge between the XML and JSON Api's
-I am getting my head around properly enumerating the various dictionaries and JSON, I know how I do it today is really quick and dirty
-Some of the state definitions and naming may change, and as I am also new to WLED they may not be useful
-This is simply a hobby, I will aim to help and support as much as I can. My intent is to open this up when it is in a maintainable state
-I need to add comprehensive error trapping etc, failures should not be damaging but may not be elegant
+"Set Effect Name" - this provides a pull down menu to select the effect on the WLED device from the 82 options provided and documented at https://github.com/Aircoookie/WLED/wiki/List-of-effects-and-palettes
+"Set Effect Intensity" - a value between 0 and 255 that has a different impact depending on the effect itself (again this is documented in the list)
+"Set Effect Speed" - a value between 0 and 255 that increases the speed of the effect for those that have a form of animation
+"Set Effect Palette" provides a pull down list of Palettes that interact with the effects, again documented in the page referenced
+"Set Primary RGB" provide RGB values to the WLED for the Primary Colour (so for example if the effect is "Solid", this will set the colour of the strip. For other effects they may transition between the primary and secondary colours)
+"Set Secondary RGB" which sets the secondary colour used for effect transitions
 
-I will also create proper documentation and an Indigo forum
+These are in addition to the ON/OFF and Brightness and Toggle actions already provided.
+
+This should now be a reasonably viable set of functionality, I will look to presets, transitions, and nightlight functionality next.
+
+I also added the WLED logo into the Plugin bundle in readiness for the plugin store, I have got permission from the developer Aircookie to include it, and he was happy to see support for WLED in another platform.
+
+I will also now start to focus on validation and error checking, as well as removing some of the shortcomings in the coding.
+
+The associated forum for the Indigo Plugin has been created at [WLED Indigo Forum] and feel free to contribute to that (https://forums.indigodomo.com/viewforum.php?f=319)
