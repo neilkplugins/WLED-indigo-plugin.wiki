@@ -10,6 +10,9 @@ Provides the following actions for each WLED device
 
 "Set Effect Speed" - a value between 0 and 255 that increases the speed of the effect for those that have a form of animation
 
+"Set Crossfade Speed" action which controls the speed of colour transitions or dimming between 0 and 255, where each unit is 100ms with a default of 7
+
+
 "Set Effect Palette" provides a pull down list of Palettes that interact with the effects, again documented in the page referenced
 
 "Set Primary RGB" provide RGB values to the WLED for the Primary Colour (so for example if the effect is "Solid", this will set the colour of the strip. For other effects they may transition between the primary and secondary colours)
