@@ -5,10 +5,15 @@ This is very much work in progress and to be used entirely at your own risk. Thi
 Provides the following actions for each WLED device
 
 "Set Effect Name" - this provides a pull down menu to select the effect on the WLED device from the 82 options provided and documented at https://github.com/Aircoookie/WLED/wiki/List-of-effects-and-palettes
+
 "Set Effect Intensity" - a value between 0 and 255 that has a different impact depending on the effect itself (again this is documented in the list)
+
 "Set Effect Speed" - a value between 0 and 255 that increases the speed of the effect for those that have a form of animation
+
 "Set Effect Palette" provides a pull down list of Palettes that interact with the effects, again documented in the page referenced
+
 "Set Primary RGB" provide RGB values to the WLED for the Primary Colour (so for example if the effect is "Solid", this will set the colour of the strip. For other effects they may transition between the primary and secondary colours)
+
 "Set Secondary RGB" which sets the secondary colour used for effect transitions
 
 These are in addition to the ON/OFF and Brightness and Toggle actions already provided.
