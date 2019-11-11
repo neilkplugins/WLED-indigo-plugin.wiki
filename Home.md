@@ -11,6 +11,7 @@ Provides the following actions for each WLED device
 "Set Effect Speed" - a value between 0 and 255 that increases the speed of the effect for those that have a form of animation
 
 "Set Crossfade Speed" action which controls the speed of colour transitions or dimming between 0 and 255, where each unit is 100ms with a default of 7
+NOTE: Be careful with the Crossfade as if you set it too long, it takes a loooong time to power off the device, to the point you think the on/off action is broken !
 
 
 "Set Effect Palette" provides a pull down list of Palettes that interact with the effects, again documented in the page referenced
