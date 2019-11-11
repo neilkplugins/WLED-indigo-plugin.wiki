@@ -19,4 +19,4 @@ I also added the WLED logo into the Plugin bundle in readiness for the plugin st
 
 I will also now start to focus on validation and error checking, as well as removing some of the shortcomings in the coding.
 
-The associated forum for the Indigo Plugin has been created at [WLED Indigo Forum] and feel free to contribute to that (https://forums.indigodomo.com/viewforum.php?f=319)
+The associated forum for the Indigo Plugin has been created and feel free to contribute to that (https://forums.indigodomo.com/viewforum.php?f=319)
