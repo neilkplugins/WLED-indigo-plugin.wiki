@@ -9,6 +9,9 @@ The base plugin has two configuration options.
 1) The polling frequency in Seconds - This determines how often the plugin will request a status updated from the WLED device API.  If you are triggering based on external control of the WLED then triggers will only operate up to a maximum of this time (The longest possible time in seconds between updates).  Indigo actions will update and generate triggers independently of this setting, it will only impact changes made from the WLED UI, or external triggers.
 2) Request Timeout also in Seconds - This is the timeout period the plugin uses when making requests to the WLED API.  In testing I noticed the WLED's can take longer to respond when heavily loaded.  If you see "Read timed out" errors in the log consider increasing this figure.  Also pay attention to the overall network connection to the WLED, as this may be network related.
 
+## WLED Device Configuration
+
+The only configuration option when creating an Indigo device is the devices IP Address.
 
 ## **Indigo Actions for WLED Devices**
 
