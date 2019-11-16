@@ -105,4 +105,4 @@ I will also now start to focus on validation and error checking, as well as remo
 
 ## Further information and questions
 
-The associated forum for the Indigo Plugin is at (https://forums.indigodomo.com/viewforum.php?f=319) and please use that to raise questions or to ask for support, or feature requests.
+The associated forum for the Indigo Plugin is at (https://forums.indigodomo.com/viewforum.php?f=319) and please use that to raise questions, ask for support, or feature requests.
