@@ -2,7 +2,7 @@
 
 This is very much work in progress and to be used entirely at your own risk. This is my first plugin and I am doing it as a practical driver to learn python, and developing Indigo plugins.
 
-**Indigo Actions for WLED Devices**
+## **Indigo Actions for WLED Devices**
 
 **"Set Effect Name"** - this provides a pull down menu to select the effect on the WLED device from the 82 options provided and documented at https://github.com/Aircoookie/WLED/wiki/List-of-effects-and-palettes
 
@@ -23,6 +23,8 @@ NOTE: Be careful with the Crossfade as if you set it too long, it takes a loooon
 **"Recall Preset"** which recalls presets that have been defined on the WLED device.
 
 These are in addition to the ON/OFF and Brightness and Toggle actions that are native to the base dimmer device.
+
+**Device States**
 
 This should now be a reasonably viable set of functionality, I will look to Macro's as the final area to investigate
 
