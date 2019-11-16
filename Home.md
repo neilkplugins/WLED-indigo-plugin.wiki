@@ -6,7 +6,6 @@ This is very much work in progress and to be used entirely at your own risk. Thi
 
 The base plugin has two configuration options.
 
-![Config Window](https://user-images.githubusercontent.com/12731595/68999940-ced40a80-08bf-11ea-97af-5316127c8beb.png)
 
 ![](https://user-images.githubusercontent.com/12731595/68999944-e0b5ad80-08bf-11ea-98dc-9b0832a58310.png)
 
@@ -16,6 +15,9 @@ The base plugin has two configuration options.
 2) Request Timeout also in Seconds - This is the timeout period the plugin uses when making requests to the WLED API.  In testing I noticed the WLED's can take longer to respond when heavily loaded.  If you see "Read timed out" errors in the log consider increasing this figure.  Also pay attention to the overall network connection to the WLED, as this may be network related.
 
 ## WLED Device Configuration
+
+![Device Window](https://user-images.githubusercontent.com/12731595/68999940-ced40a80-08bf-11ea-97af-5316127c8beb.png)
+
 
 The only configuration option when creating an Indigo device is the devices IP Address.
 
