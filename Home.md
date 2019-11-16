@@ -35,7 +35,54 @@ NOTE: Be careful with the Crossfade as if you set it too long, it takes a loooon
 
 These are in addition to the ON/OFF and Brightness and Toggle actions that are native to the base dimmer device.
 
-**Device States**
+## **Device States**
+
+Each device instance supports the following states, all of which have associated triggers.
+
+**WLEDfreeheap =** free heap memory on the WLED, Aircookie recommends keeping this above 10k
+
+**WLEDversion =** currently tested with 0.8.6
+
+**brightness =** the master dimmer brightness (0-255)
+
+**effect =** The index number of the effect
+
+**effectintensity =** value of the effect intensity slider (0-255)
+
+**effectname =** The text name of the current effect
+
+**effectspeed =** value of the effect speed slider (0-255)
+
+**nightlightbrightness =** brightness value used for nightlight function (no plugin functionality for nightlight)
+
+**nightlightduration =** duration value for the nightlight function (as above)
+
+**nightlightfade =** nightlight fade value (again no plugin functionality)
+
+**palette =** the index number of the current palette
+
+**palette name =** The text name of the current palette
+
+**playlist =** The current playlist (will read -1 and no plugin functionality)
+
+**preset =** Current preset (-1 to 65535, with -1 meaning none)
+
+**primaryredvalue =** Define WLED primary effect colour red level (All colours 0-255)
+
+**primarygreenvalue =** Define WLED primary effect colour green level
+
+**primarybluevalue =** Define WLED primary effect colour blue level
+
+**secondaryaryredvalue =** Define WLED secondary effect colour red level (All colours 0-255)
+
+**secondarygreenvalue =** Define WLED secondary effect colour green level
+
+**secondarybluevalue =** Define WLED secondary effect colour blue level
+
+**segment =** to support future WLED versions that will segment strips, currently always 0
+
+**transition =** sets the speed of fades or colour transitions (0-255. where 1 unit represent 100ms)
+
 
 This should now be a reasonably viable set of functionality, I will look to Macro's as the final area to investigate
 
