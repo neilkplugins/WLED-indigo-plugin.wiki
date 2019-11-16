@@ -15,7 +15,7 @@ The base plugin has two configuration options.
 
 ## WLED Device Configuration
 
-![Device Window](https://user-images.githubusercontent.com/12731595/68999940-ced40a80-08bf-11ea-97af-5316127c8beb.png)
+
 
 
 The only configuration option when creating an Indigo device is the devices IP Address.
@@ -46,6 +46,8 @@ NOTE: Be careful with the Crossfade as if you set it too long, it takes a loooon
 These are in addition to the ON/OFF and Brightness and Toggle actions that are native to the base dimmer device.
 
 ## **Device States**
+
+![Device Window](https://user-images.githubusercontent.com/12731595/68999940-ced40a80-08bf-11ea-97af-5316127c8beb.png)
 
 Each device instance supports the following states, all of which have associated triggers.
 
