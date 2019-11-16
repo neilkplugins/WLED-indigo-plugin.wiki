@@ -83,6 +83,7 @@ Each device instance supports the following states, all of which have associated
 
 **transition =** sets the speed of fades or colour transitions (0-255. where 1 unit represent 100ms)
 
+## Next Steps
 
 This should now be a reasonably viable set of functionality, I will look to Macro's as the final area to investigate
 
