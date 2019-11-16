@@ -20,9 +20,11 @@ NOTE: Be careful with the Crossfade as if you set it too long, it takes a loooon
 
 "Set Secondary RGB" which sets the secondary colour used for effect transitions
 
+"Recall Preset" which recalls presets that have been defined on the WLED device.
+
 These are in addition to the ON/OFF and Brightness and Toggle actions already provided.
 
-This should now be a reasonably viable set of functionality, I will look to presets, transitions, and nightlight functionality next.
+This should now be a reasonably viable set of functionality, I will look to Macro's as the final area to investigate
 
 I also added the WLED logo into the Plugin bundle in readiness for the plugin store, I have got permission from the developer Aircookie to include it, and he was happy to see support for WLED in another platform.
 
