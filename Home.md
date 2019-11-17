@@ -97,11 +97,11 @@ Each device instance supports the following states, all of which have associated
 
 ## Next Steps
 
-This should now be a reasonably viable set of functionality, I will look to Macro's as the final area to investigate
+This should now be a reasonably viable set of functionality.
 
 I also added the WLED logo into the Plugin bundle in readiness for the plugin store, I have got permission from the developer Aircookie to include it, and he was happy to see support for WLED in another platform.
 
-I will also now start to focus on validation and error checking, as well as removing some of the shortcomings in the coding.
+This is now a beta version, with validation and error checking included.  Future versions may support Macros, new WLED versions, and have enhanced code quality.  
 
 ## Further information and questions
 
