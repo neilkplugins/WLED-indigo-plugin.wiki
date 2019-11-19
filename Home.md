@@ -43,6 +43,8 @@ NOTE: Be careful with the Crossfade as if you set it too long, it takes a loooon
 
 **"Recall Preset"** which recalls presets that have been defined on the WLED device.
 
+## Standard Indigo Dimmer Actions
+
 These are in addition to the ON/OFF and Brightness and Toggle actions that are native to the base dimmer device.
 
 ## **Device States**
