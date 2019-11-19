@@ -22,8 +22,7 @@ The only configuration option when creating an Indigo device is the devices IP A
 
 ## **Indigo Actions for WLED Devices**
 
-![Actions](https://user-images.githubusercontent.com/12731595/68999947-e7442500-08bf-11ea-9aca-9cf723f8d38e.png)
-
+![Screenshot 2019-11-19 at 22 37 57](https://user-images.githubusercontent.com/12731595/69192905-78fc9e00-0b1d-11ea-892d-92f097b764c0.png)
 
 **"Set Effect Name"** - this provides a pull down menu to select the effect on the WLED device from the 82 options provided and documented at https://github.com/Aircoookie/WLED/wiki/List-of-effects-and-palettes
 
