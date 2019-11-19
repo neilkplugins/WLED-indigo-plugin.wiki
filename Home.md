@@ -85,11 +85,11 @@ Each device instance supports the following states, all of which have associated
 
 **effectspeed =** value of the effect speed slider (0-255)
 
-**nightlightbrightness =** brightness value used for nightlight function (no plugin functionality for nightlight)
+**nightlightbrightness =** brightness value used for nightlight function (no plugin functionality for nightlight, so information only)
 
-**nightlightduration =** duration value for the nightlight function (as above)
+**nightlightduration =** duration value for the nightlight function (information only)
 
-**nightlightfade =** nightlight fade value (again no plugin functionality)
+**nightlightfade =** nightlight fade value (again no plugin functionality yet, but information only)
 
 **palette =** the index number of the current palette
 
