@@ -45,7 +45,25 @@ NOTE: Be careful with the Crossfade as if you set it too long, it takes a loooon
 
 ## Standard Indigo Dimmer Actions
 
-These are in addition to the ON/OFF and Brightness and Toggle actions that are native to the base dimmer device.
+The WLED devices will respond to the following standard Indigo Device Actions (not from the WLED menu, but [Device Actions][Light/Appliance Controls] )
+
+**Turn On** 
+
+**Turn Off**
+
+**Toggle**
+
+Which should be self explanatory,As well as 
+
+**Brighten by %**
+
+**Dim by %**
+
+That will do relative dimming/brightening, useful for control pages.  I will look to add similar actions for Effect Speed and intensity in a future version.
+
+**Note** The **Set RGBW Levels** action on this same menu does not control the WLED due to the way colour works on the WLED, and that fact that brightness is handled differently to the way intended in the Indigo device.  I will investigate a better UI to set colour in future versions, but for now it is based on RGB values.  If you prefer a colour picker then I would suggest using the WLED UI to set a preset, and use the recall preset action in the plugin.
+
+
 
 ## **Device States**
 
