@@ -45,7 +45,7 @@ NOTE: Be careful with the Crossfade as if you set it too long, it takes a loooon
 
 ## Standard Indigo Dimmer Actions
 
-The WLED devices will respond to the following standard Indigo Device Actions (not from the WLED menu, but [Device Actions][Light/Appliance Controls] )
+The WLED devices will respond to the following standard Indigo Device Actions (not from the WLED actions menu, but [Device Actions][Light/Appliance Controls] )
 
 **Turn On** 
 
@@ -53,7 +53,7 @@ The WLED devices will respond to the following standard Indigo Device Actions (n
 
 **Toggle**
 
-Which should be self explanatory,As well as 
+Which should be self explanatory, As well as 
 
 **Brighten by %**
 
