@@ -128,7 +128,7 @@ This should now be a reasonably viable set of functionality.
 
 I also added the WLED logo into the Plugin bundle in readiness for the plugin store, I have got permission from the developer Aircookie to include it, and he was happy to see support for WLED in another platform.
 
-This is now a beta version, with validation and error checking included.  Future versions may support Macros, new WLED versions, and have enhanced code quality.  
+This is now the initial release version, with validation and error checking included.  Future versions may support Macros, new WLED versions, and have enhanced code quality.  
 
 ## Further information and questions
 
