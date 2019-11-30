@@ -23,6 +23,7 @@ The only configuration option when creating an Indigo device is the devices IP A
 ## **Indigo Actions for WLED Devices**
 
 ![Screenshot 2019-11-19 at 22 37 57](https://user-images.githubusercontent.com/12731595/69192905-78fc9e00-0b1d-11ea-892d-92f097b764c0.png)
+![Screenshot 2019-11-30 at 11 55 58](https://user-images.githubusercontent.com/12731595/69900233-cf14e100-1368-11ea-851a-a7066dbcdbf3.png)
 
 **"Set Effect Name"** - this provides a pull down menu to select the effect on the WLED device from the 82 options provided and documented at https://github.com/Aircoookie/WLED/wiki/List-of-effects-and-palettes
 
@@ -75,6 +76,8 @@ That will do relative dimming/brightening, useful for control pages.
 ## **Device States**
 
 ![Device Window](https://user-images.githubusercontent.com/12731595/68999940-ced40a80-08bf-11ea-97af-5316127c8beb.png)
+
+![Screenshot 2019-11-30 at 11 57 18](https://user-images.githubusercontent.com/12731595/69900241-e9e75580-1368-11ea-89b5-14d32f29b71a.png)
 
 Each device instance supports the following states, all of which have associated triggers.
 
