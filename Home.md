@@ -84,8 +84,8 @@ That will do relative dimming/brightening, useful for control pages.
 
 ## **Device States**
 
+![Screenshot 2019-11-30 at 14 56 27](https://user-images.githubusercontent.com/12731595/69902112-bf55c680-1381-11ea-8cd1-a9f31d1d4525.png)
 
-![Screenshot 2019-11-30 at 11 57 18](https://user-images.githubusercontent.com/12731595/69900241-e9e75580-1368-11ea-89b5-14d32f29b71a.png)
 
 Each device instance supports the following states, all of which have associated triggers.
 
