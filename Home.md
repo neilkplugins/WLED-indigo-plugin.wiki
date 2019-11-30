@@ -52,9 +52,12 @@ NOTE: Be careful with the Crossfade as if you set it too long, it takes a loooon
 
 ### New in 1.0.3-Alpha, not in plugin store
 
-**"Set UDP Send"** which via a check box will change the "Sync Lights" option in the Mobile WLED UI (it is represented differently in the Classic UI).  This will synchronise the WLED to another WLED broadcasting on the same UDP port.  This has granular control to sync all or just some of the attributes of the device (you could have the same effect with different colours for example) via the WLED Sync Settings in the WLED UI.
+**"Set UDP Send"** which via a check box will change the "Sync Lights" option in the Mobile WLED UI (it is represented differently in the Classic UI where it is the bottom arrow of the sync icon).  This will synchronise the WLED to another WLED broadcasting on the same UDP port.  This has granular control to sync all or just some of the attributes of the device (you could have the same effect with different colours for example) via the WLED Sync Settings in the WLED UI.
 
-**"Set UDP Recv"** which via a check box will change the API UDP "Send" Boolean. This only appears to make a change in the "Classic" WLED UI when sync is represented by two arrows, rather than a single "Sync Lights" toggle in the mobile UI.
+**"Set UDP Recv"** which via a check box will change the API UDP "Send" Boolean. This only appears to make a change in the "Classic" WLED UI when sync is represented by two arrows, rather than a single "Sync Lights" toggle in the mobile UI.  This changes the top arrow in the classic UI sync icon.
+
+For more details on WLED UDP sync capabilities visit [Sync WLED Devices (UDP Notifier)](https://github.com/Aircoookie/WLED/wiki/Sync-WLED-devices-(UDP-Notifier))
+
 
 ### Note
 
