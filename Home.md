@@ -22,7 +22,6 @@ The only configuration option when creating an Indigo device is the devices IP A
 
 ## **Indigo Actions for WLED Devices**
 
-![Screenshot 2019-11-19 at 22 37 57](https://user-images.githubusercontent.com/12731595/69192905-78fc9e00-0b1d-11ea-892d-92f097b764c0.png)
 ![Screenshot 2019-11-30 at 11 55 58](https://user-images.githubusercontent.com/12731595/69900233-cf14e100-1368-11ea-851a-a7066dbcdbf3.png)
 
 **"Set Effect Name"** - this provides a pull down menu to select the effect on the WLED device from the 82 options provided and documented at https://github.com/Aircoookie/WLED/wiki/List-of-effects-and-palettes
@@ -51,6 +50,16 @@ NOTE: Be careful with the Crossfade as if you set it too long, it takes a loooon
 
 **"Recall Preset"** which recalls presets that have been defined on the WLED device.
 
+### New in 1.0.2-Alpha
+
+**"Set UDP Synchronise Mode"** which via a check box will change the "Sync Lights" option in the Mobile WLED UI (it is represented differently in the Classic UI).  This will synchronise the WLED to another WLED broadcasting on the same UDP port.  This has granular control to sync all or just some of the attributes of the device (you could have the same effect with different colours for example) via the WLED Sync Settings in the WLED UI.
+
+**"Set UDP Broadcast Mode"** which via a check box will change the API UDP "Send" Boolean. This only appears to make a change in the "Classic" WLED UI when sync is represented by two arrows, rather than a single "Sync Lights" toggle in the mobile UI.
+
+### Note
+
+The UDP Broadcast mode makes the appropriate change to the device state via the JSON API, but I do not fully understand the usage, or the order of precedence for this versus the sync settings in the WELD UI Sync Settings. The "Set UDP Synchronise Mode" does work as I expect if another WLED is set to broadcast.  Feedback on this area appreciated from people with more experience.  I will also raise a question with Aircookie.
+
 ## Standard Indigo Dimmer Actions
 
 The WLED devices will respond to the following standard Indigo Device Actions (not from the WLED actions menu, but [Device Actions][Light/Appliance Controls] )
@@ -75,7 +84,6 @@ That will do relative dimming/brightening, useful for control pages.
 
 ## **Device States**
 
-![Device Window](https://user-images.githubusercontent.com/12731595/68999940-ced40a80-08bf-11ea-97af-5316127c8beb.png)
 
 ![Screenshot 2019-11-30 at 11 57 18](https://user-images.githubusercontent.com/12731595/69900241-e9e75580-1368-11ea-89b5-14d32f29b71a.png)
 
@@ -125,11 +133,19 @@ Each device instance supports the following states, all of which have associated
 
 **transition =** sets the speed of fades or colour transitions (0-255. where 1 unit represent 100ms)
 
+### New in 1.0.2-alpha (to be released)
+
+**sendToUDP =** Yes/No Boolean that sets the JSON API UDP "Send" option
+
+**syncToBroadcastUDP =** Yes/No Boolean that sets JSON API UDP "Recv" option, this shows as "Sync Lights" toggle in the WLED UI
+
+
+
 ## Next Steps
 
 This should now be a reasonably viable set of functionality.
 
-I also added the WLED logo into the Plugin bundle in readiness for the plugin store, I have got permission from the developer Aircookie to include it, and he was happy to see support for WLED in another platform.
+I also added the WLED logo into the Plugin bundle for the plugin store, I have got permission from the developer Aircookie to include it, and he was happy to see support for WLED in another platform.
 
 This is now the initial release version, with validation and error checking included.  Future versions may support Macros, new WLED versions, and have enhanced code quality.  
 
