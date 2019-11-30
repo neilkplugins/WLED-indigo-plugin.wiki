@@ -22,7 +22,7 @@ The only configuration option when creating an Indigo device is the devices IP A
 
 ## **Indigo Actions for WLED Devices**
 
-![Screenshot 2019-11-30 at 11 55 58](https://user-images.githubusercontent.com/12731595/69900233-cf14e100-1368-11ea-851a-a7066dbcdbf3.png)
+![Screenshot 2019-11-30 at 14 56 59](https://user-images.githubusercontent.com/12731595/69902140-edd3a180-1381-11ea-8fb5-44af59bb82b9.png)
 
 **"Set Effect Name"** - this provides a pull down menu to select the effect on the WLED device from the 82 options provided and documented at https://github.com/Aircoookie/WLED/wiki/List-of-effects-and-palettes
 
@@ -50,7 +50,7 @@ NOTE: Be careful with the Crossfade as if you set it too long, it takes a loooon
 
 **"Recall Preset"** which recalls presets that have been defined on the WLED device.
 
-### New in 1.0.2-Alpha, not in plugin store
+### New in 1.0.3-Alpha, not in plugin store
 
 **"Set UDP Send"** which via a check box will change the "Sync Lights" option in the Mobile WLED UI (it is represented differently in the Classic UI).  This will synchronise the WLED to another WLED broadcasting on the same UDP port.  This has granular control to sync all or just some of the attributes of the device (you could have the same effect with different colours for example) via the WLED Sync Settings in the WLED UI.
 
