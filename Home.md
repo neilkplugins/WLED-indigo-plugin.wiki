@@ -52,9 +52,9 @@ NOTE: Be careful with the Crossfade as if you set it too long, it takes a loooon
 
 ### New in 1.0.2-Alpha, not in plugin store
 
-**"Set UDP Synchronise Mode"** which via a check box will change the "Sync Lights" option in the Mobile WLED UI (it is represented differently in the Classic UI).  This will synchronise the WLED to another WLED broadcasting on the same UDP port.  This has granular control to sync all or just some of the attributes of the device (you could have the same effect with different colours for example) via the WLED Sync Settings in the WLED UI.
+**"Set UDP Send"** which via a check box will change the "Sync Lights" option in the Mobile WLED UI (it is represented differently in the Classic UI).  This will synchronise the WLED to another WLED broadcasting on the same UDP port.  This has granular control to sync all or just some of the attributes of the device (you could have the same effect with different colours for example) via the WLED Sync Settings in the WLED UI.
 
-**"Set UDP Broadcast Mode"** which via a check box will change the API UDP "Send" Boolean. This only appears to make a change in the "Classic" WLED UI when sync is represented by two arrows, rather than a single "Sync Lights" toggle in the mobile UI.
+**"Set UDP Recv"** which via a check box will change the API UDP "Send" Boolean. This only appears to make a change in the "Classic" WLED UI when sync is represented by two arrows, rather than a single "Sync Lights" toggle in the mobile UI.
 
 ### Note
 
@@ -133,11 +133,11 @@ Each device instance supports the following states, all of which have associated
 
 **transition =** sets the speed of fades or colour transitions (0-255. where 1 unit represent 100ms)
 
-### New in 1.0.2-alpha 
+### New in 1.0.2-alpha but this will change in the release version 
 
-**sendToUDP =** Yes/No Boolean that sets the JSON API UDP "Send" option
+**UDPsend =** Yes/No Boolean that sets the JSON API UDP "Send" option
 
-**syncToBroadcastUDP =** Yes/No Boolean that sets JSON API UDP "Recv" option, this shows as "Sync Lights" toggle in the WLED UI
+**UDPrecv =** Yes/No Boolean that sets JSON API UDP "Recv" option, this shows as "Sync Lights" toggle in the WLED UI
 
 
 
