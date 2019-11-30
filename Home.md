@@ -133,12 +133,13 @@ Each device instance supports the following states, all of which have associated
 
 **transition =** sets the speed of fades or colour transitions (0-255. where 1 unit represent 100ms)
 
-### New in 1.0.2-alpha but this will change in the release version 
+### New in 1.0.3-alpha not on plugin store
 
-**UDPsend =** Yes/No Boolean that sets the JSON API UDP "Send" option
+**UDPsend =** Yes/No Boolean that sets the JSON API UDP "Send" option to broadcast UDP states to other WLEDS listening on the same UDP port.  This adjusts the "bottom arrow" of the sync icon on the classic WLED UI
 
-**UDPrecv =** Yes/No Boolean that sets JSON API UDP "Recv" option, this shows as "Sync Lights" toggle in the WLED UI
+**UDPrecv =** Yes/No Boolean that sets JSON API UDP "Recv" option, this shows as "Sync Lights" toggle in the WLED Mobile UI or the "top arrow" of the sync icon in the classic WLED UI
 
+For more details on WLED UDP sync capabilities visit [Sync WLED Devices (UDP Notifier)](https://github.com/Aircoookie/WLED/wiki/Sync-WLED-devices-(UDP-Notifier))
 
 
 ## Next Steps
