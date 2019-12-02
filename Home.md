@@ -18,7 +18,7 @@ The base plugin has two configuration options.
 
 
 
-The only configuration option when creating an Indigo device is the devices IP Address.
+The only configuration option when creating an Indigo device is the WLED's IP Address.
 
 ## **Indigo Actions for WLED Devices**
 
