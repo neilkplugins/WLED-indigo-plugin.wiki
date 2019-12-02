@@ -61,7 +61,7 @@ For more details on WLED UDP sync capabilities visit [Sync WLED Devices (UDP Not
 
 ### Note
 
-The UDP Broadcast mode makes the appropriate change to the device state via the JSON API, but I do not fully understand the usage, or the order of precedence for this versus the sync settings in the WELD UI Sync Settings.  Feedback on this area appreciated from people with more experience.  
+The UDP Broadcast mode makes the appropriate change to the device state via the JSON API, but I do not fully understand the order of precedence for this versus the sync settings in the WLED UI Sync Settings.  Feedback on this area appreciated from people with more experience.  
 
 ## Standard Indigo Dimmer Actions
 
