@@ -58,6 +58,10 @@ NOTE: Be careful with the Crossfade as if you set it too long, it takes a loooon
 
 For more details on WLED UDP sync capabilities visit [Sync WLED Devices (UDP Notifier)](https://github.com/Aircoookie/WLED/wiki/Sync-WLED-devices-(UDP-Notifier))
 
+### New in 1.0.4-Alpha, not in plugin store
+
+**"Set Preset Cycle"** which via a check box will change the "Cycle Mode" toggle in the WLED UI relating to cycling presets.
+
 
 ### Note
 
@@ -143,6 +147,8 @@ Each device instance supports the following states, all of which have associated
 **UDPrecv =** Yes/No Boolean that sets JSON API UDP "Recv" option, this shows as "Sync Lights" toggle in the WLED Mobile UI or the "top arrow" of the sync icon in the classic WLED UI
 
 For more details on WLED UDP sync capabilities visit [Sync WLED Devices (UDP Notifier)](https://github.com/Aircoookie/WLED/wiki/Sync-WLED-devices-(UDP-Notifier))
+
+
 
 
 ## Next Steps
