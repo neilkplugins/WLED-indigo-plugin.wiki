@@ -17,7 +17,6 @@ The base plugin has two configuration options.
 
 
 
-
 The only configuration option when creating an Indigo device is the WLED's IP Address.
 
 ## **Indigo Actions for WLED Devices**
@@ -50,7 +49,6 @@ NOTE: Be careful with the Crossfade as if you set it too long, it takes a loooon
 
 **"Recall Preset"** which recalls presets that have been defined on the WLED device.
 
-### New in 1.0.3-Alpha, not in plugin store
 
 **"Set UDP Send"** which via a check box will change the "Sync Lights" option in the Mobile WLED UI (it is represented differently in the Classic UI where it is the bottom arrow of the sync icon).  This will synchronise the WLED to another WLED broadcasting on the same UDP port.  This has granular control to sync all or just some of the attributes of the device (you could have the same effect with different colours for example) via the WLED Sync Settings in the WLED UI.
 
@@ -58,14 +56,13 @@ NOTE: Be careful with the Crossfade as if you set it too long, it takes a loooon
 
 For more details on WLED UDP sync capabilities visit [Sync WLED Devices (UDP Notifier)](https://github.com/Aircoookie/WLED/wiki/Sync-WLED-devices-(UDP-Notifier))
 
-### New in 1.0.4-Alpha, not in plugin store
 
 **"Set Preset Cycle"** which via a check box will change the "Cycle Mode" toggle in the WLED UI relating to cycling presets.
 
 
 ### Note
 
-The UDP Broadcast mode makes the appropriate change to the device state via the JSON API, but I do not fully understand the order of precedence for this versus the sync settings in the WLED UI Sync Settings.  Feedback on this area appreciated from people with more experience.  
+The UDP Broadcast mode makes the appropriate change to the device state via the JSON API.
 
 ## Standard Indigo Dimmer Actions
 
@@ -140,7 +137,6 @@ Each device instance supports the following states, all of which have associated
 
 **transition =** sets the speed of fades or colour transitions (0-255. where 1 unit represent 100ms)
 
-### New in 1.0.3-alpha not on plugin store
 
 **UDPsend =** Yes/No Boolean that sets the JSON API UDP "Send" option to broadcast UDP states to other WLEDS listening on the same UDP port.  This adjusts the "bottom arrow" of the sync icon on the classic WLED UI
 
@@ -157,7 +153,7 @@ This should now be a reasonably viable set of functionality.
 
 I also added the WLED logo into the Plugin bundle for the plugin store, I have permission from the developer Aircookie to include it, and he was happy to see support for WLED in another platform.
 
-This is now the initial release version, with validation and error checking included.  Future versions may support Macros, new WLED versions, and have enhanced code quality.  
+This is now the second released version, with validation and error checking included.  Very limited WLED 0.9.0 support is added to simply expose the WIFI data to the Indigo Event Log if plugin debugging is enabled.  This may help with WLED wifi issues.  More comprehensive 0.9.0 support will follow.
 
 ## Further information and questions
 
